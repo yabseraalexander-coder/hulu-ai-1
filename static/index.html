@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hulu AI Marketplace</title><link rel="stylesheet" href="/static/style.css"></head><body>
+<header><h1>Hulu AI</h1><div id="who"></div></header>
+<main>
+<p id="demo" class="note" hidden>Demo mode: no AI model is connected, so results are placeholders.</p>
+<p id="msg" role="alert"></p>
+<section id="auth"><h2>Log in or register</h2>
+<form id="authForm"><input name="name" placeholder="Name (to register)"><input name="email" type="email" placeholder="Email" required>
+<input name="password" type="password" placeholder="Password (8+ characters)" required>
+<select name="role"><option value="user">I use AI tools</option><option value="developer">I am a developer</option></select>
+<button value="login">Log in</button><button value="register">Register</button></form></section>
+<section id="run" hidden><h2>Give the agents a goal</h2>
+<form id="taskForm"><textarea name="goal" rows="5" placeholder="Summarize this text and translate it to Amharic: ..." required></textarea>
+<select name="language"><option>English</option><option>Amharic</option><option>Afaan Oromo</option></select>
+<button>Run</button></form><div id="output"></div></section>
+<section><h2>Marketplace</h2><input id="search" placeholder="Search tools"><div id="tools"></div></section>
+<section id="dev" hidden><h2>Publish a tool</h2>
+<form id="toolForm"><input name="name" placeholder="Tool name" required>
+<select name="category"><option>summarize</option><option>translate</option><option>write</option><option>general</option></select>
+<input name="description" placeholder="What does it do?" required><textarea name="instructions" rows="3" placeholder="Instructions for the AI" required></textarea>
+<button>Submit for approval</button></form></section>
+<section id="admin" hidden><h2>Waiting for approval</h2><div id="pending"></div></section>
+</main><script src="/static/app.js"></script></body></html>
